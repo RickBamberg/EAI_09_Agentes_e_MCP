@@ -1,0 +1,46 @@
+# ═══════════════════════════════════════════════════════════════════════
+# EAI_09_Agentes_e_MCP — requirements.txt
+# ═══════════════════════════════════════════════════════════════════════
+#
+# IMPORTANTE: NUNCA adicione `shared @ file:...` aqui.
+# O shared/ não é pacote instalável — bs.setup() resolve via sys.path.
+# Só libs externas do PyPI.
+#
+# Instalação (na raiz do projetão, que contém shared/):
+#   pip install -r EAI_09/requirements.txt
+#
+# Este arquivo é atualizado por Chat B (MCP, Frameworks, Projetos) com
+# dependências adicionais. Versão atual: Chat A completa.
+
+# ── Core (todos os 14 notebooks de Chat A) ─────────────────────────────
+openai>=1.40                # SDK compatível com DeepSeek/OpenAI/Ollama
+python-dotenv>=1.0          # .env auto-discovery
+pydantic>=2.7               # contratos (extra="forbid", Decimal, validators)
+json-repair>=0.20           # conserta JSON malformado do LLM antes de json.loads
+
+# ── Extras usados em Chat A ────────────────────────────────────────────
+tenacity>=8.0               # retry com backoff (tool_using_agent/03, demo 6b)
+scikit-learn>=1.3           # TF-IDF para buscar_documentacao (single_agent/02)
+                            # trazer numpy junto (dependência implícita)
+
+# ═══════════════════════════════════════════════════════════════════════
+# CHAT B — adicionar aqui (MCP, Frameworks, Projetos)
+# ═══════════════════════════════════════════════════════════════════════
+#
+# Multi-agente e MCP (03_MCP/, 04_Agentes_MCP/, 02_Agentes/multi_agent/):
+#   mcp>=1.0                 # SDK oficial do Model Context Protocol
+#   fastmcp>=0.4             # (opcional) wrapper ergonômico para servidores MCP
+#   httpx>=0.27              # cliente HTTP async (MCP transporte)
+#
+# Frameworks (05_Frameworks_de_Agentes/):
+#   langgraph>=0.2           # orquestração de agentes em grafo (LangChain)
+#   langchain-core>=0.3      # base do LangGraph
+#   crewai>=0.70             # framework multi-agente baseado em roles
+#   # microsoft-agent-framework — quando disponível no PyPI (preview via GitHub)
+#
+# Projetos/Agente_de_Vendas (interface Streamlit):
+#   streamlit>=1.35          # app web do agente de vendas
+#
+# Observação: as versões são mínimas (>=). Fixar em produção, flexível
+# em notebook didático. Se um notebook precisar de lib específica,
+# adicione aqui NA MESMA EDIÇÃO, com comentário indicando qual notebook.
