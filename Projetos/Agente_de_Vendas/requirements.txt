@@ -1,0 +1,32 @@
+# Agente_de_Vendas — dependências do projeto
+# Python >= 3.10
+
+# Núcleo do agente
+openai>=1.30
+python-dotenv>=1.0
+
+# Dados
+pandas>=2.0
+openpyxl>=3.1
+tabulate>=0.9
+
+# Gráficos
+matplotlib>=3.7
+
+# Web
+flask>=3.0
+fastapi>=0.110
+uvicorn[standard]>=0.29
+
+# Notebook MCP
+fastmcp>=0.4
+nest_asyncio>=1.6
+
+# ── Chat B: frameworks e projetos ──
+mcp>=1.0
+fastmcp>=0.4
+nest_asyncio>=1.6
+langgraph>=0.2
+crewai>=0.30
+streamlit>=1.30
+tabulate>=0.9

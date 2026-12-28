@@ -1,0 +1,51 @@
+Estrutura do Projeto Agente de Vendas
+
+Agente_de_Vendas
+│   ├───DER.pdf
+│   ├───agente.py
+│   ├───app.py
+│   ├───estrutura_projeto.txt
+│   ├───AGENT_CONTEXT.md
+│   └───README.md
+│   
+├───conversor
+│   ├───backtest_geral.ipynb
+│   ├───converte_clientes.ipynb
+│   ├───converte_produtos.ipynb
+│   ├───converte_vendas.ipynb
+│   ├───cria_calendario.ipynb
+│   ├───modelo_escolhido_metricas.ipynb
+│   └───previsao_multi_step.ipynb
+│           
+├───data
+│   └───DBVendas.db
+│       
+├───logs
+│   ├───requisicoes.db
+│   └───requisicoes.log
+│       
+├───notebooks
+│   ├───agente_vendas.ipynb
+│   │       
+│   └───outputs
+│           previsao_demanda_proximos_meses.xlsx
+│           previsao_proximos_meses.xlsx
+│           top20_produtos.xlsx
+│           
+├───outputs
+│
+├───planilhas
+│   ├───Canal.xlsx
+│   ├───Categoria.xlsx
+│   ├───Cidade.xlsx
+│   ├───Clientes.csv
+│   ├───Clientes.txt
+│   ├───Marca.xlsx
+│   ├───Produto.xlsx
+│   ├───Subcategoria.xlsx
+│   ├───vendas_2010_2013.xlsx
+│   ├───vendas_2014_2017.xlsx
+│   └───vendas_2018_2021.xlsx
+│       
+└───templates
+    └───index.html
