@@ -1,0 +1,13 @@
+{
+  "timestamp": "20261207_123723",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "n_perguntas": 13,
+  "sucesso_geral_pct": 100.0,
+  "tool_ok_pct": 100.0,
+  "content_ok_pct": 100.0,
+  "latency_media_ms": 4973,
+  "latency_p95_ms": 6763,
+  "reconsulta_pct": 0.0,
+  "iteracoes_media": 1.92
+}

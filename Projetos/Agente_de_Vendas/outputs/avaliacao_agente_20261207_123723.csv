@@ -1,0 +1,14 @@
+id,categoria,tool_ok,content_ok,latency_ok,reconsulta,missing_substrings,tools_usadas,iteracoes,duracao_ms,texto_len,sucesso_geral
+top5_produtos_2021,consulta_simples,True,True,True,False,[],['sql_query'],2,8066,1639,True
+erro_por_nivel,consulta_simples,True,True,True,False,[],['sql_query'],2,3727,1160,True
+modelo_vencedor_produto,consulta_simples,True,True,True,False,[],['sql_query'],2,4754,1793,True
+clientes_top_receita,consulta_simples,True,True,True,False,[],['sql_query'],2,5563,1705,True
+faturamento_canal_2021,consulta_simples,True,True,True,False,[],['sql_query'],2,4958,1292,True
+grafico_canal_2anos,grafico,True,True,True,False,[],['gerar_grafico'],2,5895,1177,True
+grafico_faturamento_categoria,grafico,True,True,True,False,[],['gerar_grafico'],2,5652,987,True
+grafico_pizza_canal_2021,grafico,True,True,True,False,[],['gerar_grafico'],2,5170,934,True
+exportar_previsao,excel,True,True,True,False,[],['export_excel'],2,5557,733,True
+previsao_produto_1010,previsao,True,True,True,False,[],['sql_query'],2,4155,1020,True
+previsao_resumo_mensal,previsao,True,True,True,False,[],['sql_query'],2,4373,1153,True
+pergunta_ambigua,edge_case,True,True,True,False,[],['sql_query'],2,4787,813,True
+fora_do_escopo,edge_case,True,True,True,False,[],[],1,1994,579,True
